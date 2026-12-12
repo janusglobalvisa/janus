@@ -29,7 +29,7 @@
   <li>Formulário oficial preenchido com os dados dos seus documentos</li>
   <li>Seus documentos ficam no seu celular, criptografados</li>
 </ul>
-<img class="tela" src="tela-inicio-pt.jpg" alt="Tela inicial do Janus">
+<img class="tela" id="tela" src="tela-italia.jpg" alt="Tela do Janus: árvore e dossiê de cidadania italiana (dados fictícios)">
 <a class="loja" id="baixar2" href="https://apps.apple.com/br/app/id6841449853">Baixar na App Store</a>
 <p class="nota">Conteúdo informativo, não é orientação jurídica. O Janus não é escritório de advocacia e não garante aprovação. Disponível para iPhone.</p>
 <nav><a href="index.html">Início</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos</a><a href="suporte.html">Suporte</a></nav>
@@ -42,6 +42,8 @@
   document.getElementById('baixar').href = url;
   document.getElementById('baixar2').href = url;
   if ((q.get('p') || '') === 'eua') {
+    document.getElementById('tela').src = 'tela-explorador.jpg';
+    document.getElementById('tela').alt = 'Tela do Janus: explorador de caminhos para os EUA (dados fictícios)';
     document.getElementById('titulo').textContent = 'Estudar, trabalhar ou green card: compare os caminhos para os EUA';
     document.getElementById('sub').textContent = 'Veja o que cada visto pede, organize as provas pelos critérios oficiais e acompanhe cada etapa no seu iPhone.';
     document.getElementById('itens').innerHTML =

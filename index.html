@@ -62,7 +62,6 @@ h1 em{font-style:italic;color:var(--prim)}
 .btn.prim{background:linear-gradient(145deg,#12858b,#0A4F53);color:#fff;box-shadow:0 10px 24px rgba(14,107,112,.35)}
 .btn.sec{background:var(--sup);color:var(--texto);border:1px solid var(--borda)}
 .btn small{display:block;font-weight:500;font-size:12px;opacity:.85}
-.loja{cursor:default}
 .confianca{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:26px;font-size:14px;color:var(--sec)}
 .confianca span{display:inline-flex;align-items:center;gap:6px}
 .ok{width:18px;height:18px;flex:none}
@@ -180,18 +179,18 @@ footer a{color:var(--sec)}
 </div></header>
 
 <main>
-<a href="https://apps.apple.com/app/id6841449853" target="_blank" rel="noopener" style="display:block;background:#0B4F53;color:#fff;text-align:center;padding:12px 16px;font-weight:700;text-decoration:none">🍎 Novidade: o Janus já está na App Store para iPhone. Baixar →</a>
+<a href="https://apps.apple.com/br/app/id6841449853?ct=site-banner" target="_blank" rel="noopener" style="display:block;background:#0B4F53;color:#fff;text-align:center;padding:12px 16px;font-weight:700;text-decoration:none">🍎 Novidade: o Janus já está na App Store para iPhone. Baixar →</a>
 <a href="beta.html" style="display:block;background:#0F6B70;color:#fff;text-align:center;padding:12px 16px;font-weight:700;text-decoration:none">📱 Convite: use o Janus no Android antes de todo mundo — grátis, entra em 2 minutos. Quero testar →</a>
 <section class="hero"><div class="wrap">
   <div class="surge">
-    <span class="eyebrow"><i></i><span data-t="eyebrow">Green Card por emprego · EB-1A · EB-2 NIW</span></span>
+    <span class="eyebrow"><i></i><span data-t="eyebrow">Cidadania europeia · Vistos · Green Card EB-1A e NIW</span></span>
     <h1 data-t="h1" data-html>Seu dossiê de imigração, <em>organizado</em> do primeiro documento ao PDF final.</h1>
     <p class="lead" data-t="lead">O Janus guarda seus documentos com criptografia no seu celular, organiza tudo nas pastas com os nomes oficiais e mostra, com fonte e data, o que ainda falta conferir.</p>
     <div class="ctas">
-      <span class="btn prim loja" role="note" aria-label="Em breve na App Store e no Google Play">
-        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm0 3v13h10V5H7zm5 14.2a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg>
-        <span><small data-t="breve1">Em breve</small><span data-t="breve2">iPhone e Android</span></span>
-      </span>
+      <a class="btn prim" id="btnLoja" href="https://apps.apple.com/br/app/id6841449853?ct=site" target="_blank" rel="noopener">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+        <span><small data-t="breve1">Baixar na</small><span data-t="breve2">App Store</span></span>
+      </a>
       <a class="btn sec" href="#como" data-t="como">Ver como funciona</a>
     </div>
     <div class="confianca">
@@ -284,10 +283,10 @@ footer a{color:var(--sec)}
 <script>
 (function(){
   var T={
-    pt:{nav1:"Recursos",nav2:"Privacidade",nav3:"Planos",eyebrow:"Green Card por emprego · EB-1A · EB-2 NIW",
+    pt:{nav1:"Recursos",nav2:"Privacidade",nav3:"Planos",eyebrow:"Cidadania europeia · Vistos · Green Card EB-1A e NIW",
       h1:'Seu dossiê de imigração, <em>organizado</em> do primeiro documento ao PDF final.',
       lead:"O Janus guarda seus documentos com criptografia no seu celular, organiza tudo nas pastas com os nomes oficiais e mostra, com fonte e data, o que ainda falta conferir.",
-      breve1:"Em breve",breve2:"iPhone e Android",como:"Ver como funciona",c1:"Criptografado no aparelho",c2:"Sem cadastro",c3:"Sem anúncios nem rastreamento",
+      breve1:"Baixar na",breve2:"App Store",como:"Ver como funciona",c1:"Criptografado no aparelho",c2:"Sem cadastro",c3:"Sem anúncios nem rastreamento",
       fl1:"Pasta conferida",fl2:"PDF pronto para revisão",m_pais:"Estados Unidos",m_passos:"4 de 10 passos",m_v:"6 verde",m_a:"3 amarelo",m_r:"1 vermelho",
       m_prox:"PRÓXIMA AÇÃO",m_acao:"Adicionar cartas de recomendação",m_fazer:"Fazer agora →",m_p1:"Diploma e histórico",m_p2:"2 de 3 cartas",m_p3:"Rascunho",
       k1:"Recursos",h2a:"Tudo o que o seu pedido exige, num só lugar.",p2a:"Feito para quem monta o próprio dossiê ou quer chegar ao advogado com tudo organizado.",
@@ -321,10 +320,10 @@ footer a{color:var(--sec)}
       aviso:"O Janus Global Visa é uma ferramenta de organização. Não é escritório de advocacia, não presta aconselhamento jurídico, não representa ninguém perante autoridades e não é afiliado ao USCIS, ao Departamento de Estado ou a qualquer governo. Nenhum resultado é garantido: a decisão cabe sempre à autoridade competente. Regras e taxas mudam — confira sempre nas fontes oficiais.",
       f1:"Privacidade",f2:"Suporte",f3:"Termos",
       paises:{US:"Estados Unidos",PT:"Portugal",DE:"Alemanha",GB:"Reino Unido",FR:"França",ES:"Espanha",IT:"Itália",IE:"Irlanda",NL:"Países Baixos",CH:"Suíça",SE:"Suécia",DK:"Dinamarca",NO:"Noruega",FI:"Finlândia",CA:"Canadá",AU:"Austrália",NZ:"Nova Zelândia",JP:"Japão",CN:"China",BR:"Brasil"}},
-    es:{nav1:"Funciones",nav2:"Privacidad",nav3:"Planes",eyebrow:"Green Card por empleo · EB-1A · EB-2 NIW",
+    es:{nav1:"Funciones",nav2:"Privacidad",nav3:"Planes",eyebrow:"Ciudadanía europea · Visados · Green Card EB-1A y NIW",
       h1:'Tu expediente de inmigración, <em>organizado</em> desde el primer documento hasta el PDF final.',
       lead:"Janus guarda tus documentos cifrados en tu teléfono, organiza todo en carpetas con los nombres oficiales y muestra, con fuente y fecha, lo que aún falta revisar.",
-      breve1:"Próximamente",breve2:"iPhone y Android",como:"Ver cómo funciona",c1:"Cifrado en el dispositivo",c2:"Sin registro",c3:"Sin anuncios ni rastreo",
+      breve1:"Descárgalo en",breve2:"App Store",como:"Ver cómo funciona",c1:"Cifrado en el dispositivo",c2:"Sin registro",c3:"Sin anuncios ni rastreo",
       fl1:"Carpeta revisada",fl2:"PDF listo para revisión",m_pais:"Estados Unidos",m_passos:"4 de 10 pasos",m_v:"6 verde",m_a:"3 amarillo",m_r:"1 rojo",
       m_prox:"PRÓXIMA ACCIÓN",m_acao:"Agregar cartas de recomendación",m_fazer:"Hacerlo ahora →",m_p1:"Diploma y notas",m_p2:"2 de 3 cartas",m_p3:"Borrador",
       k1:"Funciones",h2a:"Todo lo que exige tu solicitud, en un solo lugar.",p2a:"Hecho para quien arma su propio expediente o quiere llegar al abogado con todo organizado.",
@@ -358,10 +357,10 @@ footer a{color:var(--sec)}
       aviso:"Janus Global Visa es una herramienta de organización. No es un despacho de abogados, no presta asesoría legal, no representa a nadie ante autoridades y no está afiliado a USCIS, al Departamento de Estado ni a ningún gobierno. Ningún resultado está garantizado: la decisión siempre corresponde a la autoridad competente. Las reglas y tasas cambian — revisa siempre las fuentes oficiales.",
       f1:"Privacidad",f2:"Soporte",f3:"Términos",
       paises:{US:"Estados Unidos",PT:"Portugal",DE:"Alemania",GB:"Reino Unido",FR:"Francia",ES:"España",IT:"Italia",IE:"Irlanda",NL:"Países Bajos",CH:"Suiza",SE:"Suecia",DK:"Dinamarca",NO:"Noruega",FI:"Finlandia",CA:"Canadá",AU:"Australia",NZ:"Nueva Zelanda",JP:"Japón",CN:"China",BR:"Brasil"}},
-    fr:{nav1:"Fonctions",nav2:"Confidentialité",nav3:"Offres",eyebrow:"Green Card par l'emploi · EB-1A · EB-2 NIW",
+    fr:{nav1:"Fonctions",nav2:"Confidentialité",nav3:"Offres",eyebrow:"Nationalité européenne · Visas · Green Card EB-1A et NIW",
       h1:'Votre dossier d’immigration, <em>organisé</em> du premier document au PDF final.',
       lead:"Janus garde vos documents chiffrés sur votre téléphone, les range dans des dossiers aux noms officiels et indique, avec source et date, ce qui reste à vérifier.",
-      breve1:"Bientôt",breve2:"iPhone et Android",como:"Voir comment ça marche",c1:"Chiffré sur l’appareil",c2:"Sans inscription",c3:"Sans publicité ni pistage",
+      breve1:"Télécharger sur l’",breve2:"App Store",como:"Voir comment ça marche",c1:"Chiffré sur l’appareil",c2:"Sans inscription",c3:"Sans publicité ni pistage",
       fl1:"Dossier vérifié",fl2:"PDF prêt pour relecture",m_pais:"États-Unis",m_passos:"4 étapes sur 10",m_v:"6 vert",m_a:"3 jaune",m_r:"1 rouge",
       m_prox:"PROCHAINE ACTION",m_acao:"Ajouter des lettres de recommandation",m_fazer:"Le faire maintenant →",m_p1:"Diplôme et relevé de notes",m_p2:"2 lettres sur 3",m_p3:"Brouillon",
       k1:"Fonctions",h2a:"Tout ce que votre demande exige, au même endroit.",p2a:"Conçu pour ceux qui montent leur propre dossier ou veulent arriver chez l’avocat avec tout en ordre.",
@@ -395,10 +394,10 @@ footer a{color:var(--sec)}
       aviso:"Janus Global Visa est un outil d’organisation. Ce n’est pas un cabinet d’avocats, il ne fournit pas de conseil juridique, ne représente personne auprès des autorités et n’est affilié ni à l’USCIS, ni au Département d’État, ni à aucun gouvernement. Aucun résultat n’est garanti : la décision appartient toujours à l’autorité compétente. Règles et frais changent — vérifiez toujours les sources officielles.",
       f1:"Confidentialité",f2:"Assistance",f3:"Conditions",
       paises:{US:"États-Unis",PT:"Portugal",DE:"Allemagne",GB:"Royaume-Uni",FR:"France",ES:"Espagne",IT:"Italie",IE:"Irlande",NL:"Pays-Bas",CH:"Suisse",SE:"Suède",DK:"Danemark",NO:"Norvège",FI:"Finlande",CA:"Canada",AU:"Australie",NZ:"Nouvelle-Zélande",JP:"Japon",CN:"Chine",BR:"Brésil"}},
-    de:{nav1:"Funktionen",nav2:"Datenschutz",nav3:"Preise",eyebrow:"Green Card über Beschäftigung · EB-1A · EB-2 NIW",
+    de:{nav1:"Funktionen",nav2:"Datenschutz",nav3:"Preise",eyebrow:"EU-Staatsbürgerschaft · Visa · Green Card EB-1A und NIW",
       h1:'Ihr Einwanderungsdossier, <em>organisiert</em> vom ersten Dokument bis zum fertigen PDF.',
       lead:"Janus speichert Ihre Dokumente verschlüsselt auf Ihrem Handy, ordnet alles in Ordner mit den offiziellen Bezeichnungen und zeigt mit Quelle und Datum, was noch zu prüfen ist.",
-      breve1:"Demnächst",breve2:"iPhone und Android",como:"So funktioniert es",c1:"Auf dem Gerät verschlüsselt",c2:"Ohne Registrierung",c3:"Ohne Werbung und Tracking",
+      breve1:"Laden im",breve2:"App Store",como:"So funktioniert es",c1:"Auf dem Gerät verschlüsselt",c2:"Ohne Registrierung",c3:"Ohne Werbung und Tracking",
       fl1:"Ordner geprüft",fl2:"PDF bereit zur Prüfung",m_pais:"Vereinigte Staaten",m_passos:"4 von 10 Schritten",m_v:"6 grün",m_a:"3 gelb",m_r:"1 rot",
       m_prox:"NÄCHSTER SCHRITT",m_acao:"Empfehlungsschreiben hinzufügen",m_fazer:"Jetzt erledigen →",m_p1:"Diplom und Notenauszug",m_p2:"2 von 3 Briefen",m_p3:"Entwurf",
       k1:"Funktionen",h2a:"Alles, was Ihr Antrag verlangt, an einem Ort.",p2a:"Für alle, die ihr Dossier selbst zusammenstellen oder gut vorbereitet zum Anwalt gehen wollen.",
@@ -432,10 +431,10 @@ footer a{color:var(--sec)}
       aviso:"Janus Global Visa ist ein Organisationswerkzeug. Es ist keine Anwaltskanzlei, bietet keine Rechtsberatung, vertritt niemanden vor Behörden und ist weder mit USCIS noch mit dem US-Außenministerium oder einer anderen Regierung verbunden. Kein Ergebnis ist garantiert: Die Entscheidung trifft immer die zuständige Behörde. Regeln und Gebühren ändern sich — prüfen Sie immer die offiziellen Quellen.",
       f1:"Datenschutz",f2:"Support",f3:"Bedingungen",
       paises:{US:"Vereinigte Staaten",PT:"Portugal",DE:"Deutschland",GB:"Vereinigtes Königreich",FR:"Frankreich",ES:"Spanien",IT:"Italien",IE:"Irland",NL:"Niederlande",CH:"Schweiz",SE:"Schweden",DK:"Dänemark",NO:"Norwegen",FI:"Finnland",CA:"Kanada",AU:"Australien",NZ:"Neuseeland",JP:"Japan",CN:"China",BR:"Brasilien"}},
-    ar:{nav1:"الميزات",nav2:"الخصوصية",nav3:"الخطط",eyebrow:"البطاقة الخضراء عبر العمل · EB-1A · EB-2 NIW",
+    ar:{nav1:"الميزات",nav2:"الخصوصية",nav3:"الخطط",eyebrow:"الجنسية الأوروبية · التأشيرات · البطاقة الخضراء EB-1A و NIW",
       h1:'ملف الهجرة الخاص بك، <em>منظَّم</em> من أول مستند حتى ملف PDF النهائي.',
       lead:"يحفظ Janus مستنداتك مشفّرة على هاتفك، وينظّم كل شيء في مجلدات بالأسماء الرسمية، ويُظهر مع المصدر والتاريخ ما الذي لا يزال بحاجة إلى مراجعة.",
-      breve1:"قريبًا",breve2:"iPhone و Android",como:"شاهد كيف يعمل",c1:"مشفّر على الجهاز",c2:"بدون تسجيل",c3:"بدون إعلانات أو تتبّع",
+      breve1:"حمّله من",breve2:"App Store",como:"شاهد كيف يعمل",c1:"مشفّر على الجهاز",c2:"بدون تسجيل",c3:"بدون إعلانات أو تتبّع",
       fl1:"تمت مراجعة المجلد",fl2:"PDF جاهز للمراجعة",m_pais:"الولايات المتحدة",m_passos:"4 من 10 خطوات",m_v:"6 أخضر",m_a:"3 أصفر",m_r:"1 أحمر",
       m_prox:"الإجراء التالي",m_acao:"أضف خطابات التوصية",m_fazer:"نفّذ الآن ←",m_p1:"الشهادة وكشف الدرجات",m_p2:"2 من 3 خطابات",m_p3:"مسودة",
       k1:"الميزات",h2a:"كل ما يتطلبه طلبك، في مكان واحد.",p2a:"مصمَّم لمن يُعدّ ملفه بنفسه أو يريد الوصول إلى المحامي وكل شيء منظَّم.",
@@ -469,10 +468,10 @@ footer a{color:var(--sec)}
       aviso:"Janus Global Visa أداة تنظيم. ليس مكتب محاماة، ولا يقدّم استشارات قانونية، ولا يمثّل أحدًا أمام السلطات، ولا يرتبط بـ USCIS أو وزارة الخارجية الأمريكية أو أي حكومة. لا توجد نتيجة مضمونة: القرار دائمًا للجهة المختصة. القواعد والرسوم تتغير — تحقّق دائمًا من المصادر الرسمية.",
       f1:"الخصوصية",f2:"الدعم",f3:"الشروط",
       paises:{US:"الولايات المتحدة",PT:"البرتغال",DE:"ألمانيا",GB:"المملكة المتحدة",FR:"فرنسا",ES:"إسبانيا",IT:"إيطاليا",IE:"أيرلندا",NL:"هولندا",CH:"سويسرا",SE:"السويد",DK:"الدنمارك",NO:"النرويج",FI:"فنلندا",CA:"كندا",AU:"أستراليا",NZ:"نيوزيلندا",JP:"اليابان",CN:"الصين",BR:"البرازيل"}},
-    zh:{nav1:"功能",nav2:"隐私",nav3:"方案",eyebrow:"职业移民绿卡 · EB-1A · EB-2 NIW",
+    zh:{nav1:"功能",nav2:"隐私",nav3:"方案",eyebrow:"欧洲国籍 · 签证 · EB-1A 与 NIW 绿卡",
       h1:'你的移民材料，从第一份文件到最终 PDF，<em>井井有条</em>。',
       lead:"Janus 将你的文件加密保存在手机上，按官方名称整理到文件夹中，并注明来源和日期，告诉你还有哪些需要核对。",
-      breve1:"即将推出",breve2:"iPhone 和 Android",como:"了解使用方式",c1:"设备端加密",c2:"无需注册",c3:"无广告、无追踪",
+      breve1:"下载于",breve2:"App Store",como:"了解使用方式",c1:"设备端加密",c2:"无需注册",c3:"无广告、无追踪",
       fl1:"文件夹已核对",fl2:"PDF 可供审阅",m_pais:"美国",m_passos:"10 步中的第 4 步",m_v:"6 绿",m_a:"3 黄",m_r:"1 红",
       m_prox:"下一步",m_acao:"添加推荐信",m_fazer:"立即处理 →",m_p1:"学位证书和成绩单",m_p2:"3 封信中的 2 封",m_p3:"草稿",
       k1:"功能",h2a:"申请所需的一切，集中在一处。",p2a:"专为自行准备材料、或希望把一切整理好再去见律师的人打造。",
@@ -506,10 +505,10 @@ footer a{color:var(--sec)}
       aviso:"Janus Global Visa 是一款整理工具。它不是律师事务所，不提供法律建议，不代表任何人与当局打交道，也与 USCIS、美国国务院或任何政府无关。不保证任何结果：决定权始终在主管机关。规则和费用会变化——请务必查阅官方来源。",
       f1:"隐私",f2:"支持",f3:"条款",
       paises:{US:"美国",PT:"葡萄牙",DE:"德国",GB:"英国",FR:"法国",ES:"西班牙",IT:"意大利",IE:"爱尔兰",NL:"荷兰",CH:"瑞士",SE:"瑞典",DK:"丹麦",NO:"挪威",FI:"芬兰",CA:"加拿大",AU:"澳大利亚",NZ:"新西兰",JP:"日本",CN:"中国",BR:"巴西"}},
-    hi:{nav1:"सुविधाएँ",nav2:"गोपनीयता",nav3:"प्लान",eyebrow:"रोज़गार-आधारित ग्रीन कार्ड · EB-1A · EB-2 NIW",
+    hi:{nav1:"सुविधाएँ",nav2:"गोपनीयता",nav3:"प्लान",eyebrow:"यूरोपीय नागरिकता · वीज़ा · ग्रीन कार्ड EB-1A और NIW",
       h1:'आपका इमिग्रेशन डोज़ियर, पहले दस्तावेज़ से अंतिम PDF तक <em>व्यवस्थित</em>।',
       lead:"Janus आपके दस्तावेज़ों को आपके फ़ोन पर एन्क्रिप्ट करके रखता है, सब कुछ आधिकारिक नामों वाले फ़ोल्डरों में व्यवस्थित करता है और स्रोत व तारीख़ के साथ दिखाता है कि अभी क्या जाँचना बाकी है।",
-      breve1:"जल्द आ रहा है",breve2:"iPhone और Android",como:"देखें यह कैसे काम करता है",c1:"डिवाइस पर एन्क्रिप्टेड",c2:"कोई रजिस्ट्रेशन नहीं",c3:"न विज्ञापन, न ट्रैकिंग",
+      breve1:"डाउनलोड करें",breve2:"App Store",como:"देखें यह कैसे काम करता है",c1:"डिवाइस पर एन्क्रिप्टेड",c2:"कोई रजिस्ट्रेशन नहीं",c3:"न विज्ञापन, न ट्रैकिंग",
       fl1:"फ़ोल्डर जाँचा गया",fl2:"PDF समीक्षा के लिए तैयार",m_pais:"संयुक्त राज्य अमेरिका",m_passos:"10 में से 4 चरण",m_v:"6 हरा",m_a:"3 पीला",m_r:"1 लाल",
       m_prox:"अगला कदम",m_acao:"सिफ़ारिश पत्र जोड़ें",m_fazer:"अभी करें →",m_p1:"डिग्री और मार्कशीट",m_p2:"3 में से 2 पत्र",m_p3:"ड्राफ़्ट",
       k1:"सुविधाएँ",h2a:"आपके आवेदन की हर ज़रूरत, एक ही जगह।",p2a:"उनके लिए जो अपना डोज़ियर ख़ुद तैयार करते हैं या पूरी तैयारी के साथ वकील के पास जाना चाहते हैं।",
@@ -543,10 +542,10 @@ footer a{color:var(--sec)}
       aviso:"Janus Global Visa एक व्यवस्थित करने वाला टूल है। यह कोई लॉ फ़र्म नहीं है, कानूनी सलाह नहीं देता, अधिकारियों के सामने किसी का प्रतिनिधित्व नहीं करता और USCIS, अमेरिकी विदेश विभाग या किसी सरकार से संबद्ध नहीं है। किसी परिणाम की गारंटी नहीं है: फ़ैसला हमेशा सक्षम प्राधिकारी का होता है। नियम और शुल्क बदलते रहते हैं — हमेशा आधिकारिक स्रोत देखें।",
       f1:"गोपनीयता",f2:"सहायता",f3:"शर्तें",
       paises:{US:"संयुक्त राज्य अमेरिका",PT:"पुर्तगाल",DE:"जर्मनी",GB:"यूनाइटेड किंगडम",FR:"फ़्रांस",ES:"स्पेन",IT:"इटली",IE:"आयरलैंड",NL:"नीदरलैंड",CH:"स्विट्ज़रलैंड",SE:"स्वीडन",DK:"डेनमार्क",NO:"नॉर्वे",FI:"फ़िनलैंड",CA:"कनाडा",AU:"ऑस्ट्रेलिया",NZ:"न्यूज़ीलैंड",JP:"जापान",CN:"चीन",BR:"ब्राज़ील"}},
-    ru:{nav1:"Возможности",nav2:"Конфиденциальность",nav3:"Тарифы",eyebrow:"Грин-карта через работу · EB-1A · EB-2 NIW",
+    ru:{nav1:"Возможности",nav2:"Конфиденциальность",nav3:"Тарифы",eyebrow:"Гражданство ЕС · Визы · Грин-карта EB-1A и NIW",
       h1:'Ваше иммиграционное досье — <em>в порядке</em> от первого документа до итогового PDF.',
       lead:"Janus хранит ваши документы в зашифрованном виде на телефоне, раскладывает всё по папкам с официальными названиями и показывает, с источником и датой, что ещё нужно проверить.",
-      breve1:"Скоро",breve2:"iPhone и Android",como:"Как это работает",c1:"Шифрование на устройстве",c2:"Без регистрации",c3:"Без рекламы и слежки",
+      breve1:"Загрузите в",breve2:"App Store",como:"Как это работает",c1:"Шифрование на устройстве",c2:"Без регистрации",c3:"Без рекламы и слежки",
       fl1:"Папка проверена",fl2:"PDF готов к проверке",m_pais:"США",m_passos:"4 из 10 шагов",m_v:"6 зелёных",m_a:"3 жёлтых",m_r:"1 красный",
       m_prox:"СЛЕДУЮЩИЙ ШАГ",m_acao:"Добавить рекомендательные письма",m_fazer:"Сделать сейчас →",m_p1:"Диплом и выписка оценок",m_p2:"2 из 3 писем",m_p3:"Черновик",
       k1:"Возможности",h2a:"Всё, что нужно для вашей петиции, в одном месте.",p2a:"Для тех, кто собирает досье сам или хочет прийти к юристу полностью подготовленным.",
@@ -580,10 +579,10 @@ footer a{color:var(--sec)}
       aviso:"Janus Global Visa — инструмент для организации документов. Это не юридическая фирма: он не даёт юридических консультаций, никого не представляет перед органами власти и не связан с USCIS, Госдепартаментом США или каким-либо правительством. Результат не гарантирован: решение всегда принимает компетентный орган. Правила и сборы меняются — всегда сверяйтесь с официальными источниками.",
       f1:"Конфиденциальность",f2:"Поддержка",f3:"Условия",
       paises:{US:"США",PT:"Португалия",DE:"Германия",GB:"Великобритания",FR:"Франция",ES:"Испания",IT:"Италия",IE:"Ирландия",NL:"Нидерланды",CH:"Швейцария",SE:"Швеция",DK:"Дания",NO:"Норвегия",FI:"Финляндия",CA:"Канада",AU:"Австралия",NZ:"Новая Зеландия",JP:"Япония",CN:"Китай",BR:"Бразилия"}},
-    ja:{nav1:"機能",nav2:"プライバシー",nav3:"プラン",eyebrow:"雇用ベースのグリーンカード · EB-1A · EB-2 NIW",
+    ja:{nav1:"機能",nav2:"プライバシー",nav3:"プラン",eyebrow:"欧州の市民権 · ビザ · グリーンカード EB-1A・NIW",
       h1:'あなたの移民書類を、最初の1枚から最終PDFまで<em>きちんと整理</em>。',
       lead:"Janusは書類をスマートフォン上で暗号化して保存し、公式名称のフォルダーに整理し、まだ確認が必要な点を出典と日付つきで示します。",
-      breve1:"近日公開",breve2:"iPhone と Android",como:"使い方を見る",c1:"端末内で暗号化",c2:"登録不要",c3:"広告・トラッキングなし",
+      breve1:"ダウンロード",breve2:"App Store",como:"使い方を見る",c1:"端末内で暗号化",c2:"登録不要",c3:"広告・トラッキングなし",
       fl1:"フォルダー確認済み",fl2:"PDFのレビュー準備完了",m_pais:"アメリカ合衆国",m_passos:"10ステップ中4",m_v:"緑 6",m_a:"黄 3",m_r:"赤 1",
       m_prox:"次のアクション",m_acao:"推薦状を追加",m_fazer:"今すぐ行う →",m_p1:"学位証明書と成績証明書",m_p2:"推薦状 3通中2通",m_p3:"下書き",
       k1:"機能",h2a:"申請に必要なものを、ひとつの場所に。",p2a:"書類を自分で準備する方、すべて整えてから弁護士に相談したい方のために。",
@@ -617,10 +616,10 @@ footer a{color:var(--sec)}
       aviso:"Janus Global Visaは書類整理のためのツールです。法律事務所ではなく、法的助言を提供せず、当局に対して誰かを代理することもなく、USCIS、米国国務省、その他いかなる政府とも提携していません。結果は保証されません。判断は常に所管当局が行います。ルールや手数料は変わります — 必ず公式情報源をご確認ください。",
       f1:"プライバシー",f2:"サポート",f3:"利用規約",
       paises:{US:"アメリカ合衆国",PT:"ポルトガル",DE:"ドイツ",GB:"イギリス",FR:"フランス",ES:"スペイン",IT:"イタリア",IE:"アイルランド",NL:"オランダ",CH:"スイス",SE:"スウェーデン",DK:"デンマーク",NO:"ノルウェー",FI:"フィンランド",CA:"カナダ",AU:"オーストラリア",NZ:"ニュージーランド",JP:"日本",CN:"中国",BR:"ブラジル"}},
-    en:{nav1:"Features",nav2:"Privacy",nav3:"Plans",eyebrow:"Employment-based Green Card · EB-1A · EB-2 NIW",
+    en:{nav1:"Features",nav2:"Privacy",nav3:"Plans",eyebrow:"European citizenship · Visas · Green Card EB-1A & NIW",
       h1:'Your immigration dossier, <em>organized</em> from the first document to the final PDF.',
       lead:"Janus keeps your documents encrypted on your phone, organizes everything into folders with the official names and shows, with source and date, what still needs review.",
-      breve1:"Coming soon",breve2:"iPhone and Android",como:"See how it works",c1:"Encrypted on device",c2:"No account",c3:"No ads or tracking",
+      breve1:"Download on the",breve2:"App Store",como:"See how it works",c1:"Encrypted on device",c2:"No account",c3:"No ads or tracking",
       fl1:"Folder reviewed",fl2:"PDF ready for review",m_pais:"United States",m_passos:"4 of 10 steps",m_v:"6 green",m_a:"3 yellow",m_r:"1 red",
       m_prox:"NEXT ACTION",m_acao:"Add recommendation letters",m_fazer:"Do it now →",m_p1:"Diploma and transcript",m_p2:"2 of 3 letters",m_p3:"Draft",
       k1:"Features",h2a:"Everything your petition needs, in one place.",p2a:"Built for people who prepare their own dossier or want to reach their attorney fully organized.",
