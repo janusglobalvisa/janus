@@ -41,6 +41,13 @@
   var url = 'https://apps.apple.com/br/app/id6841449853?ct=' + ct;
   document.getElementById('baixar').href = url;
   document.getElementById('baixar2').href = url;
+  // iPhone/iPad: abre a App Store direto (pedido do Mario, 14/12/2026); ?fica=1 desliga para conferir a página.
+  var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (ios && !q.get('fica')) {
+    var b = document.getElementById('baixar');
+    if (b) b.textContent = 'Abrindo a App Store…';
+    setTimeout(function(){ location.href = url; }, 900);
+  }
   if ((q.get('p') || '') === 'eua') {
     document.getElementById('tela').src = 'tela-explorador.jpg';
     document.getElementById('tela').alt = 'Tela do Janus: explorador de caminhos para os EUA (dados fictícios)';
